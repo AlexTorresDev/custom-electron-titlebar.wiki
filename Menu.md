@@ -1,3 +1,5 @@
+<p align="center">🔴<b>IMPORTANT The menu attribute is no longer present. Can not be used <code>menu:</code> on <code>Titlebar({</code></b></p><br/>
+
 To implement a menu to title bar you need to follow below steps:
 
 ## Create or use default
