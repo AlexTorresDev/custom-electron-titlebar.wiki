@@ -1,1 +1,0 @@
-[Documentation (Beta)](https://cet.alextrs.dev/en/docs/get-started/)
