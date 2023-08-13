@@ -13,7 +13,7 @@ new Titlebar(options);
 ## Background color of the titlebar
 This is the background color of the titlebar. It can be a hexadecimal color using `TitlebarColor.fromHex(color)` or a `TitlebarColor`.
 
-For more details on colors, see [Titlebar Color](./titlebar-color).
+For more details on colors, see [Colors](./Colors).
 
 ```js
 const options = {
