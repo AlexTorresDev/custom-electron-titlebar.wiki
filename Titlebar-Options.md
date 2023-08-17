@@ -41,6 +41,15 @@ const options = {
 };
 ```
 
+or using `nativeImage`
+```js
+const options = {
+  icon: nativeImage.createFromPath(path.join(__dirname, 'icon.png'))
+};
+```
+
+For more details on `NativeImage`, see [Electron NativeImage](https://www.electronjs.org/docs/latest/api/native-image).
+
 ## Application icon size
 
 This is the size of the icon that is displayed in the titlebar. This must be a number and must be between 16 and 24. (size in pixels)
